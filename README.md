@@ -90,3 +90,7 @@ Alternative models (edit `MODEL_NAME` in the script):
 - `Qwen/Qwen2.5-14B-Instruct` - Higher quality, needs 24GB+ VRAM
 - `meta-llama/Llama-3.1-8B-Instruct` - ~16GB VRAM
 - `mistralai/Mistral-7B-Instruct-v0.3` - ~14GB VRAM
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
